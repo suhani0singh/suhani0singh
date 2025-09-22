@@ -7,7 +7,7 @@ I'm **Suhani Singh**, welcome to my GitHub profile! 🚀
 - 🌱 Learning: **Next.js, TypeScript, and AI tools**  
 - 👯 Looking to collaborate on: **innovative web apps & creative projects**  
 - 💬 Ask me about: **JavaScript, React, or anything tech-related**  
-- 📫 Reach me at: https://x.com/codewithsuhani  
+- 📫 Reach me at: https://x.com/codewithsu 
 - ⚡ Fun fact: **I love turning ideas into working projects**  
 
 ---
